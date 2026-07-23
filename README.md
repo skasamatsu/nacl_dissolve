@@ -259,11 +259,7 @@ ase gui POSCAR_NaCl_water
 
 水分子数は、次式で見積もります。
 
-$$
-N_{\mathrm{water}}
-=
-\frac{\rho V N_{\mathrm{A}}}{M_{\mathrm{water}}}
-$$
+$$N_{\mathrm{water}} = \frac{\rho V N_{\mathrm{A}}}{M_{\mathrm{water}}}$$
 
 ここで、
 
@@ -276,31 +272,23 @@ $$
 
 単位変換は、
 
-$$
-1\ \mathrm{\AA}^3=10^{-24}\ \mathrm{cm}^3
-$$
+$$1\ \mathrm{\AA}^3 = 10^{-24}\ \mathrm{cm}^3$$
 
 です。
 
 密度1.0 g cm⁻³では、おおよそ
 
-$$
-N_{\mathrm{water}} \simeq 0.0334V_{\mathrm{\AA}^3}
-$$
+$$N_{\mathrm{water}} \simeq 0.0334V_{\mathrm{\AA}^3}$$
 
 となります。
 
 例えば、
 
-$$
-V=30\times30\times15=13500\ \mathrm{\AA}^3
-$$
+$$V = 30\times30\times15 = 13500\ \mathrm{\AA}^3$$
 
 ならば、
 
-$$
-N_{\mathrm{water}}\simeq451
-$$
+$$N_{\mathrm{water}} \simeq 451$$
 
 です。
 
@@ -352,9 +340,7 @@ Packmolは、幾何学的に分子を配置するプログラムです。出力�
 
 初期構造について、ポテンシャルエネルギーと最大原子力
 
-$$
-\max_i |\mathbf{F}_i|
-$$
+$$\max_i |\mathbf{F}_i|$$
 
 を確認します。
 
@@ -461,11 +447,7 @@ Naについて、次の配位数を計算します。
 
 Naが溶解する場合は、典型的に
 
-$$
-N_{\mathrm{Na-Cl}}\downarrow,
-\qquad
-N_{\mathrm{Na-O}}\uparrow
-$$
+$$N_{\mathrm{Na-Cl}}\downarrow,\qquad N_{\mathrm{Na-O}}\uparrow$$
 
 という変化が期待されます。
 
@@ -550,9 +532,7 @@ SURFACE_GAP = 1.8
 
 水素を含むMDでは、最初は
 
-$$
-\Delta t=0.25\text{–}0.5\ \mathrm{fs}
-$$
+$$\Delta t = 0.25\text{--}0.5\ \mathrm{fs}$$
 
 程度から確認するのが安全です。
 
