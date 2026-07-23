@@ -262,22 +262,22 @@ ase gui POSCAR_NaCl_water
 $$
 N_{\mathrm{water}}
 =
-\frac{\rho V N_\mathrm{A}}{M_\mathrm{water}}
+\frac{\rho V N_{\mathrm{A}}}{M_{\mathrm{water}}}
 $$
 
 ここで、
 
 - $\rho$：水の密度
 - $V$：水領域の体積
-- $N_\mathrm{A}$：アボガドロ定数
-- $M_\mathrm{water}$：水のモル質量
+- $N_{\mathrm{A}}$：アボガドロ定数
+- $M_{\mathrm{water}}$：水のモル質量
 
 です。
 
 単位変換は、
 
 $$
-1\ \mathrm{\AA^3}=10^{-24}\ \mathrm{cm^3}
+1\ \mathrm{\AA}^3=10^{-24}\ \mathrm{cm}^3
 $$
 
 です。
@@ -285,7 +285,7 @@ $$
 密度1.0 g cm⁻³では、おおよそ
 
 $$
-N_{\mathrm{water}} \simeq 0.0334V_{\mathrm{\AA^3}}
+N_{\mathrm{water}} \simeq 0.0334V_{\mathrm{\AA}^3}
 $$
 
 となります。
@@ -293,7 +293,7 @@ $$
 例えば、
 
 $$
-V=30\times30\times15=13500\ \mathrm{\AA^3}
+V=30\times30\times15=13500\ \mathrm{\AA}^3
 $$
 
 ならば、
