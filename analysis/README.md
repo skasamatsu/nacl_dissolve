@@ -22,6 +22,33 @@
 
 ## 準備
 
+### 0　初回だけ｜ダウンロードして展開する
+
+すでにMDを実行する計算機に `analysis` フォルダがあり、中に `analyze.py` と `settings.py` がそろっていれば手順1へ進みます。
+
+1. [GitHubのトップページを開く](https://github.com/skasamatsu/nacl_dissolve)。この手引書は別のタブに残しておくと便利です。ページが見つからない場合は研究室で使うGitHubアカウントでログインし、それでも開けなければ教員に連絡します。
+2. ファイル一覧の上の緑色の **Code** をクリックし、**Download ZIP** を選びます。保存先を聞かれたら「ダウンロード」を選びます。
+3. 下の表を見て、まとめて保存されたZIPファイルを普通のフォルダに戻します。この操作を「展開」と呼びます。
+
+|使っているPC|展開する操作|
+|---|---|
+|Windows|エクスプローラーで「ダウンロード」を開き、`nacl_dissolve-main.zip` を右クリック →「すべて展開」→「展開」。ZIPをダブルクリックしただけでは、中身が見えても展開は終わっていません。|
+|Mac|Finderで「ダウンロード」を開き、`nacl_dissolve-main.zip` をダブルクリックします。すでに同じ名前のフォルダができていれば、それを開きます。|
+
+**展開できたか確認しましょう。** `nacl_dissolve-main` を開きます。中に同じ名前のフォルダがあればもう一度開きます。次のように見えたら成功です。
+
+```text
+nacl_dissolve-main/
+├── make_model.py
+└── analysis/          ← このフォルダを使います
+    ├── analyze.py
+    ├── practice.py
+    ├── requirements.txt
+    └── settings.py
+```
+
+ほかのファイルもあります。手元のPCで解析する場合は、この `analysis` を使います。**研究室の計算機で解析する場合**は、普段MDの入力ファイルを送る方法で、展開した `analysis` フォルダごと計算機の自分の作業場所に転送します。すでに編集した設定や結果がある場合は、上書きしないよう別の場所にコピーしてください。
+
 ### 1　作業する場所を確認する
 
 普段MD計算のコマンドを入力している画面を開きます。この画面を「ターミナル」と呼びます。以下の枠の中を**1行ずつ**コピーし、貼り付けてEnterを押します。先頭に `>>>` が見えるときはPythonの入力画面です。`exit()` と入力してEnterで戻ります。
@@ -38,19 +65,14 @@ ls
 |`analyze.py` と `settings.py`|もう目的の場所にいます。手順2へ|
 |`analysis`|`cd analysis` と入力|
 |`nacl_dissolve`|`cd nacl_dissolve/analysis` と入力|
-|どれもない|普段のファイル一覧で `analyze.py` を探し、そのファイルが入っているフォルダでターミナルを開く。見つからなければ下の取得方法へ|
+|解凍した `nacl_dissolve-main`| `cd nacl_dissolve-main/analysis` と入力|
+|どれもない|普段のファイル一覧で `analyze.py` を探し、そのファイルが入っているフォルダでターミナルを開く。見つからなければ手順0で展開先と転送先を確認|
 
 `cd` は指定したフォルダに移動する操作です。移動後はもう一度 `pwd` と `ls` を実行します。場所の末尾が `/analysis` で、一覧に次の名前があれば成功です。他のファイルも表示されます。
 
 ```text
 analyze.py   practice.py   requirements.txt   settings.py
 ```
-
-<details>
-<summary>手元に古い版しかない、またはGitHubのページを開いただけの場合</summary>
-
-[リポジトリのトップ](https://github.com/skasamatsu/nacl_dissolve)で緑の「Code」→「Download ZIP」を選びます。ダウンロードしたZIPを展開し、`nacl_dissolve-main` の中の `analysis` をフォルダごと普段MDを実行する場所にコピーします。計算機が別なら、いつも入力ファイルを転送する方法を使います。既に編集したファイルがあれば別の場所に保存しておきます。GitHubの画面でファイルを編集する必要はありません。
-</details>
 
 ### 2　普段使っているPythonで動くか試す
 
